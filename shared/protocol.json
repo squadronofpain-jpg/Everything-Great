@@ -1,0 +1,29 @@
+{
+  "name": "hermes-studio-protocol",
+  "version": "1.0.0",
+  "endpoint": "/ws",
+  "envelope": {
+    "type": "string",
+    "ts": "number (unix seconds)",
+    "payload": "object"
+  },
+  "host_to_client": [
+    "telemetry",
+    "screen_frame",
+    "pty_output",
+    "agent_event",
+    "file_diff",
+    "approval_request",
+    "pong"
+  ],
+  "client_to_host": [
+    "task_submit",
+    "approval_response",
+    "pty_input",
+    "pty_resize",
+    "hid_event",
+    "control_mode",
+    "screen_config",
+    "ping"
+  ]
+}
